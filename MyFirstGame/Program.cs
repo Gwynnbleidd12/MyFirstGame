@@ -91,7 +91,7 @@
                 {
                     if (str == hazine_str && stn == hazine_stn)
                     {
-                        Console.WriteLine("Congrulations!!! You found the treasure");
+                        Console.WriteLine("Congratulations!!! You found the treasure");
                         break;
                     }
                     else if (attacked_rooms[str - 1, stn - 1] == true)
